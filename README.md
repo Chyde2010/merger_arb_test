@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-11-27 15:25 UTC
+**Last updated:** 2026-11-30 17:15 UTC
 
 ---
 
@@ -45,7 +45,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | Win rate | 0% |
 | Avg gain on completion | +0.00% |
 | Avg loss on break | -1.43% |
-| Days running | 138 |
+| Days running | 141 |
 
 ---
 
@@ -111,8 +111,6 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 
 | Flagged | Target | Ticker | Geo | Deal Price | Spread | Source | Notes/URL |
 |---------|--------|--------|-----|-----------|--------|--------|----------|
-| 2026-11-16 | Jasper Therapeutics Reports Third Quarter 2026 Financial Res | JSPR | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/11/16/3403434/0/en/jasper-therap |
-| 2026-11-16 | Déclaration hebdomadaire des transactions sur CCI du 2026 11 | CRARY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/11/16/3403246/0/fr/d%C3%A9clarat |
 | 2026-11-17 | Cerrado Gold Announces Release Date for Third Quarter Financ | PAAS | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/11/17/3404384/0/en/cerrado-gold- |
 | 2026-11-18 | CoinShares Announces Third Quarter 2026 Results | CSHR | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/11/18/3405457/0/en/coinshares-an |
 | 2026-11-19 | Chemomab Therapeutics Announces Third Quarter 2026 Financial | CMMB | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/11/19/3406497/0/en/chemomab-ther |
@@ -126,6 +124,8 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-11-27 | Brookfield Business: 3 Key Takeaways for Long-Term Investors | BBUC | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/11/27/brookfield-business-3-key-tak |
 | 2026-11-27 | DiamondRock: 3 Key Takeaways for Long-Term Investors | DRH | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/11/27/diamondrock-3-key-takeaways-f |
 | 2026-11-27 | Diana Shipping: 3 Key Takeaways for Long-Term Investors | DSX | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/11/27/diana-shipping-3-key-takeaway |
+| 2026-11-30 | Danone takes full ownership of its fresh dairy joint venture | DANOY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/11/30/3412326/0/en/danone-takes- |
+| 2026-11-30 | Hormonal Drug CDMO Market Grows as GLP-1 Peptide Demand, Lon | TMO | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/11/30/3412091/0/en/hormonal-drug |
 
 
 ---
