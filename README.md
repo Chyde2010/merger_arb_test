@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-03 05:24 UTC
+**Last updated:** 2026-12-04 06:11 UTC
 
 ---
 
@@ -45,7 +45,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | Win rate | 0% |
 | Avg gain on completion | +0.00% |
 | Avg loss on break | -1.43% |
-| Days running | 144 |
+| Days running | 145 |
 
 ---
 
@@ -111,12 +111,6 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 
 | Flagged | Target | Ticker | Geo | Deal Price | Spread | Source | Notes/URL |
 |---------|--------|--------|-----|-----------|--------|--------|----------|
-| 2026-11-19 | ZenaTech Announces More than C$20 Million in Contracted Reve | ZENA | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/11/19/3406498/0/en/zenatech-anno |
-| 2026-11-23 | Century Communities: 3 Key Takeaways for Long-Term Investors | CCS | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/11/23/century-communities-3-key-tak |
-| 2026-11-23 | Levenza launches personal AI agents globally for the enterpr | MSFT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/11/23/3408386/0/en/levenza-launc |
-| 2026-11-23 | Win Systems’ Casino Management Software Acquired by Volaris  | CNSWY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/11/23/3408267/0/en/win-systems-c |
-| 2026-11-25 | XRP Just Dropped Below $1. Here's the Contrarian Case for Bu | XRPC | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/11/25/xrp-just-dropped-below-1-heres-the-con |
-| 2026-11-25 | Coupang vs. Home Depot: Which Consumer Stock Is a Better Buy | CPNG | US | TBC | TBC | polygon_news | https://www.fool.com/coverage/better-buy/2026/11/25/coupang-vs-home-depot-which- |
 | 2026-11-25 | Blue Gold Signs Non-Binding LOI to Acquire Established Londo | BGL | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/11/25/3410119/0/en/blue-gold-sig |
 | 2026-11-27 | Brookfield Business: 3 Key Takeaways for Long-Term Investors | BBUC | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/11/27/brookfield-business-3-key-tak |
 | 2026-11-27 | DiamondRock: 3 Key Takeaways for Long-Term Investors | DRH | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/11/27/diamondrock-3-key-takeaways-f |
@@ -126,6 +120,12 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-12-02 | CSW: 3 Key Takeaways for Long-Term Investors | CSW | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/01/csw-3-key-takeaways-for-long- |
 | 2026-12-02 | INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Lo | KGC | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/01/3413543/1087/en/investor-a |
 | 2026-12-02 | Exclusive: Mastercard's CEO Says AI Has Started a Fraud Arms | MA | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/01/exclusive-mastercard-s-ceo-says-ai-has |
+| 2026-12-04 | YRD Stock Drop – Robbins LLP Reminds Investors They May Be E | YRD | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/04/3415365/32719/en/yrd-stock |
+| 2026-12-04 | EG Stock Drop – Robbins LLP Reminds Investors They May Be El | EG | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/04/3415362/32719/en/eg-stock- |
+| 2026-12-04 | Asure: 3 Key Takeaways for Long-Term Investors | ASUR | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/03/asure-3-key-takeaways-for-lon |
+| 2026-12-04 | nVent Electric: 3 Key Takeaways for Long-Term Investors | NVT | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/03/nvent-electric-3-key-takeaway |
+| 2026-12-04 | Why Science Applications International Stock Triumphed on Th | SAIC | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/03/why-science-applications-international |
+| 2026-12-04 | American Fusion Inc. (OTCQB: AMFN) Completes Landmark Acquis | AMFN | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/03/3415333/0/en/american-fusi |
 
 
 ---
