@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-04 06:11 UTC
+**Last updated:** 2026-12-07 17:23 UTC
 
 ---
 
@@ -45,7 +45,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | Win rate | 0% |
 | Avg gain on completion | +0.00% |
 | Avg loss on break | -1.43% |
-| Days running | 145 |
+| Days running | 148 |
 
 ---
 
@@ -111,7 +111,6 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 
 | Flagged | Target | Ticker | Geo | Deal Price | Spread | Source | Notes/URL |
 |---------|--------|--------|-----|-----------|--------|--------|----------|
-| 2026-11-25 | Blue Gold Signs Non-Binding LOI to Acquire Established Londo | BGL | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/11/25/3410119/0/en/blue-gold-sig |
 | 2026-11-27 | Brookfield Business: 3 Key Takeaways for Long-Term Investors | BBUC | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/11/27/brookfield-business-3-key-tak |
 | 2026-11-27 | DiamondRock: 3 Key Takeaways for Long-Term Investors | DRH | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/11/27/diamondrock-3-key-takeaways-f |
 | 2026-11-27 | Diana Shipping: 3 Key Takeaways for Long-Term Investors | DSX | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/11/27/diana-shipping-3-key-takeaway |
@@ -125,7 +124,8 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-12-04 | Asure: 3 Key Takeaways for Long-Term Investors | ASUR | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/03/asure-3-key-takeaways-for-lon |
 | 2026-12-04 | nVent Electric: 3 Key Takeaways for Long-Term Investors | NVT | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/03/nvent-electric-3-key-takeaway |
 | 2026-12-04 | Why Science Applications International Stock Triumphed on Th | SAIC | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/03/why-science-applications-international |
-| 2026-12-04 | American Fusion Inc. (OTCQB: AMFN) Completes Landmark Acquis | AMFN | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/03/3415333/0/en/american-fusi |
+| 2026-12-07 | Medline Inc. (NASDAQ: MDLN) Investors: Class Action Lawsuit  | MDLN | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/07/3416712/9788/en/medline-in |
+| 2026-12-07 | Why Modexus Solutions Stock Is Soaring Today | MOD | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/07/why-modexus-solutions-stock-is-soaring |
 
 
 ---
