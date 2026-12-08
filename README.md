@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-07 17:23 UTC
+**Last updated:** 2026-12-08 16:59 UTC
 
 ---
 
@@ -45,7 +45,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | Win rate | 0% |
 | Avg gain on completion | +0.00% |
 | Avg loss on break | -1.43% |
-| Days running | 148 |
+| Days running | 149 |
 
 ---
 
@@ -111,11 +111,6 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 
 | Flagged | Target | Ticker | Geo | Deal Price | Spread | Source | Notes/URL |
 |---------|--------|--------|-----|-----------|--------|--------|----------|
-| 2026-11-27 | Brookfield Business: 3 Key Takeaways for Long-Term Investors | BBUC | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/11/27/brookfield-business-3-key-tak |
-| 2026-11-27 | DiamondRock: 3 Key Takeaways for Long-Term Investors | DRH | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/11/27/diamondrock-3-key-takeaways-f |
-| 2026-11-27 | Diana Shipping: 3 Key Takeaways for Long-Term Investors | DSX | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/11/27/diana-shipping-3-key-takeaway |
-| 2026-11-30 | Danone takes full ownership of its fresh dairy joint venture | DANOY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/11/30/3412326/0/en/danone-takes- |
-| 2026-12-02 | Pennant Announces Hospice Acquisition in Oregon | PNTG | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/02/3413588/0/en/pennant-annou |
 | 2026-12-02 | CSW: 3 Key Takeaways for Long-Term Investors | CSW | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/01/csw-3-key-takeaways-for-long- |
 | 2026-12-02 | INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Lo | KGC | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/01/3413543/1087/en/investor-a |
 | 2026-12-02 | Exclusive: Mastercard's CEO Says AI Has Started a Fraud Arms | MA | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/01/exclusive-mastercard-s-ceo-says-ai-has |
@@ -126,6 +121,11 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-12-04 | Why Science Applications International Stock Triumphed on Th | SAIC | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/03/why-science-applications-international |
 | 2026-12-07 | Medline Inc. (NASDAQ: MDLN) Investors: Class Action Lawsuit  | MDLN | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/07/3416712/9788/en/medline-in |
 | 2026-12-07 | Why Modexus Solutions Stock Is Soaring Today | MOD | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/07/why-modexus-solutions-stock-is-soaring |
+| 2026-12-08 | Installed Building Products: 3 Key Takeaways for Long-Term I | IBP | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/08/installed-building-products-3 |
+| 2026-12-08 | Millicom strengthens its Central American operations through | TIGO | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/08/3417254/0/en/millicom-stre |
+| 2026-12-08 | Rubico Inc. Announces Pricing of $3.0 Million Underwritten O | RUBI | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/08/3417251/0/en/rubico-inc-an |
+| 2026-12-08 | Israeli Cybersecurity Startups Raise $5.1 Billion in 2026 as | CRWD | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/08/3417045/0/en/israeli-cyber |
+| 2026-12-08 | Flagship Communities Real Estate Investment Trust Enters Nin | BSRT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/08/3417051/0/en/flagship-comm |
 
 
 ---
