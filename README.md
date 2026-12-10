@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-09 19:13 UTC
+**Last updated:** 2026-12-10 21:09 UTC
 
 ---
 
@@ -45,7 +45,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | Win rate | 0% |
 | Avg gain on completion | +0.00% |
 | Avg loss on break | -1.43% |
-| Days running | 150 |
+| Days running | 151 |
 
 ---
 
@@ -111,9 +111,6 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 
 | Flagged | Target | Ticker | Geo | Deal Price | Spread | Source | Notes/URL |
 |---------|--------|--------|-----|-----------|--------|--------|----------|
-| 2026-12-04 | Why Science Applications International Stock Triumphed on Th | SAIC | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/03/why-science-applications-international |
-| 2026-12-07 | Medline Inc. (NASDAQ: MDLN) Investors: Class Action Lawsuit  | MDLN | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/07/3416712/9788/en/medline-in |
-| 2026-12-07 | Why Modexus Solutions Stock Is Soaring Today | MOD | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/07/why-modexus-solutions-stock-is-soaring |
 | 2026-12-08 | Installed Building Products: 3 Key Takeaways for Long-Term I | IBP | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/08/installed-building-products-3 |
 | 2026-12-08 | Millicom strengthens its Central American operations through | TIGO | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/08/3417254/0/en/millicom-stre |
 | 2026-12-08 | Rubico Inc. Announces Pricing of $3.0 Million Underwritten O | RUBI | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/08/3417251/0/en/rubico-inc-an |
@@ -121,11 +118,14 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-12-08 | Flagship Communities Real Estate Investment Trust Enters Nin | BSRT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/08/3417051/0/en/flagship-comm |
 | 2026-12-09 | Kaplan Fox Urges Investors of Trip.com Group Limited (NASDAQ | TCOM | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/09/3418667/1020/en/kaplan-fox |
 | 2026-12-09 | Hershey vs. McDonald's: Which Stock Is a Better Buy for 2027 | HSY | US | TBC | TBC | polygon_news | https://www.fool.com/coverage/better-buy/2026/12/09/hershey-vs-mcdonalds-which-s |
-| 2026-12-09 | Oligonucleotide Therapeutics Market Projected to Surge at ~1 | MKKGY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/09/3418620/0/en/oligonucleoti |
 | 2026-12-09 | Why Ormat Technologies Stock Is Plunging Today | ORA | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/09/why-ormat-technologies-stock-is-plungi |
 | 2026-12-09 | Starbucks Stock Just Hit a 20-Month High. Is Wall Street Get | SBUX | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/09/starbucks-stock-just-hit-a-20-month-hi |
 | 2026-12-09 | Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. H | LLY | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/09/eli-lilly-is-near-a-record-high-novo-n |
 | 2026-12-09 | Televisa: 3 Key Takeaways for Long-Term Investors | TV | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/09/televisa-3-key-takeaways-for- |
+| 2026-12-10 | Waystar: 3 Key Takeaways for Long-Term Investors | WAY | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/10/waystar-3-key-takeaways-for-l |
+| 2026-12-10 | Robbins LLP Urges ABR Stockholders to Contact the Firm for I | ABR | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/10/3419607/32719/en/robbins-l |
+| 2026-12-10 | Space42 et Viasat officialisent la création d’Equatys | VSAT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/10/3419573/0/fr/space42-et-vi |
+| 2026-12-10 | Montauk Renewables, Inc. (NASDAQ: MNTK) Investors: Class Act | MNTK | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/10/3419560/9788/en/montauk-re |
 
 
 ---
