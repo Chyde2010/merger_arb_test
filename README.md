@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-10 21:09 UTC
+**Last updated:** 2026-12-11 22:13 UTC
 
 ---
 
@@ -45,7 +45,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | Win rate | 0% |
 | Avg gain on completion | +0.00% |
 | Avg loss on break | -1.43% |
-| Days running | 151 |
+| Days running | 152 |
 
 ---
 
@@ -111,6 +111,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 
 | Flagged | Target | Ticker | Geo | Deal Price | Spread | Source | Notes/URL |
 |---------|--------|--------|-----|-----------|--------|--------|----------|
+| 2026-12-07 | Why Modexus Solutions Stock Is Soaring Today | MOD | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/07/why-modexus-solutions-stock-is-soaring |
 | 2026-12-08 | Installed Building Products: 3 Key Takeaways for Long-Term I | IBP | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/08/installed-building-products-3 |
 | 2026-12-08 | Millicom strengthens its Central American operations through | TIGO | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/08/3417254/0/en/millicom-stre |
 | 2026-12-08 | Rubico Inc. Announces Pricing of $3.0 Million Underwritten O | RUBI | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/08/3417251/0/en/rubico-inc-an |
@@ -123,9 +124,8 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-12-09 | Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. H | LLY | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/09/eli-lilly-is-near-a-record-high-novo-n |
 | 2026-12-09 | Televisa: 3 Key Takeaways for Long-Term Investors | TV | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/09/televisa-3-key-takeaways-for- |
 | 2026-12-10 | Waystar: 3 Key Takeaways for Long-Term Investors | WAY | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/10/waystar-3-key-takeaways-for-l |
-| 2026-12-10 | Robbins LLP Urges ABR Stockholders to Contact the Firm for I | ABR | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/10/3419607/32719/en/robbins-l |
 | 2026-12-10 | Space42 et Viasat officialisent la création d’Equatys | VSAT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/10/3419573/0/fr/space42-et-vi |
-| 2026-12-10 | Montauk Renewables, Inc. (NASDAQ: MNTK) Investors: Class Act | MNTK | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/10/3419560/9788/en/montauk-re |
+| 2026-12-11 | Inventus Upsizes Non-Brokered Flow-Through Financing to $2.4 | MUX | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/11/3420242/0/en/inventus-upsi |
 
 
 ---
