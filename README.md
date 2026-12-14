@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-11 22:13 UTC
+**Last updated:** 2026-12-14 23:05 UTC
 
 ---
 
@@ -45,7 +45,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | Win rate | 0% |
 | Avg gain on completion | +0.00% |
 | Avg loss on break | -1.43% |
-| Days running | 152 |
+| Days running | 155 |
 
 ---
 
@@ -111,12 +111,6 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 
 | Flagged | Target | Ticker | Geo | Deal Price | Spread | Source | Notes/URL |
 |---------|--------|--------|-----|-----------|--------|--------|----------|
-| 2026-12-07 | Why Modexus Solutions Stock Is Soaring Today | MOD | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/07/why-modexus-solutions-stock-is-soaring |
-| 2026-12-08 | Installed Building Products: 3 Key Takeaways for Long-Term I | IBP | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/08/installed-building-products-3 |
-| 2026-12-08 | Millicom strengthens its Central American operations through | TIGO | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/08/3417254/0/en/millicom-stre |
-| 2026-12-08 | Rubico Inc. Announces Pricing of $3.0 Million Underwritten O | RUBI | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/08/3417251/0/en/rubico-inc-an |
-| 2026-12-08 | Israeli Cybersecurity Startups Raise $5.1 Billion in 2026 as | CRWD | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/08/3417045/0/en/israeli-cyber |
-| 2026-12-08 | Flagship Communities Real Estate Investment Trust Enters Nin | BSRT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/08/3417051/0/en/flagship-comm |
 | 2026-12-09 | Kaplan Fox Urges Investors of Trip.com Group Limited (NASDAQ | TCOM | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/09/3418667/1020/en/kaplan-fox |
 | 2026-12-09 | Hershey vs. McDonald's: Which Stock Is a Better Buy for 2027 | HSY | US | TBC | TBC | polygon_news | https://www.fool.com/coverage/better-buy/2026/12/09/hershey-vs-mcdonalds-which-s |
 | 2026-12-09 | Why Ormat Technologies Stock Is Plunging Today | ORA | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/09/why-ormat-technologies-stock-is-plungi |
@@ -126,6 +120,12 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-12-10 | Waystar: 3 Key Takeaways for Long-Term Investors | WAY | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/10/waystar-3-key-takeaways-for-l |
 | 2026-12-10 | Space42 et Viasat officialisent la création d’Equatys | VSAT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/10/3419573/0/fr/space42-et-vi |
 | 2026-12-11 | Inventus Upsizes Non-Brokered Flow-Through Financing to $2.4 | MUX | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/11/3420242/0/en/inventus-upsi |
+| 2026-12-14 | LegalZoom Acquires Nav to Bring Business Credit and Funding  | LZ | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/14/3421230/0/en/legalzoom-acq |
+| 2026-12-14 | Ryman: 3 Key Takeaways for Long-Term Investors | RHP | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/14/ryman-3-key-takeaways-for-lon |
+| 2026-12-14 | Proofpoint Announces Pricing of $320 million of Additional 8 | VRNS | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/14/3421213/35374/en/proofpoin |
+| 2026-12-14 | Strata: 3 Key Takeaways for Long-Term Investors | SRTA | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/14/strata-3-key-takeaways-for-lo |
+| 2026-12-14 | Roze AI Issues Letter to Shareholders Highlighting 2026 Achi | RZAI | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/14/3421164/0/en/roze-ai-issue |
+| 2026-12-14 | ESCO Earnings: 3 Things to Watch for Long-Term Investors | ESE | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/14/esco-earnings-3-things-to-wat |
 
 
 ---
