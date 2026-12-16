@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-16 01:26 UTC
+**Last updated:** 2026-12-16 16:11 UTC
 
 ---
 
@@ -122,10 +122,10 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-12-14 | Strata: 3 Key Takeaways for Long-Term Investors | SRTA | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/14/strata-3-key-takeaways-for-lo |
 | 2026-12-14 | Roze AI Issues Letter to Shareholders Highlighting 2026 Achi | RZAI | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/14/3421164/0/en/roze-ai-issue |
 | 2026-12-14 | ESCO Earnings: 3 Things to Watch for Long-Term Investors | ESE | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/14/esco-earnings-3-things-to-wat |
-| 2026-12-16 | EyePoint, Inc. Investors Seeking Lead Plaintiff Role Have Un | EYPT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/16/3422301/0/en/eyepoint-inc- |
 | 2026-12-16 | INVESTOR ALERT: Pomerantz Law Firm Investigates Claims on Be | UNF | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/15/3422269/1087/en/investor-a |
 | 2026-12-16 | INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Lo | INOD | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/15/3422228/1087/en/investor-a |
 | 2026-12-16 | INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Lo | FMC | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/15/3422198/1087/en/investor-a |
+| 2026-12-16 | 3 Things Investors Should Know About Prenetics' Q3 Earnings | PRE | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/16/3-things-investors-should-kno |
 
 
 ---
