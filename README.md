@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-14 23:05 UTC
+**Last updated:** 2026-12-16 01:26 UTC
 
 ---
 
@@ -45,7 +45,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | Win rate | 0% |
 | Avg gain on completion | +0.00% |
 | Avg loss on break | -1.43% |
-| Days running | 155 |
+| Days running | 157 |
 
 ---
 
@@ -111,10 +111,6 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 
 | Flagged | Target | Ticker | Geo | Deal Price | Spread | Source | Notes/URL |
 |---------|--------|--------|-----|-----------|--------|--------|----------|
-| 2026-12-09 | Kaplan Fox Urges Investors of Trip.com Group Limited (NASDAQ | TCOM | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/09/3418667/1020/en/kaplan-fox |
-| 2026-12-09 | Hershey vs. McDonald's: Which Stock Is a Better Buy for 2027 | HSY | US | TBC | TBC | polygon_news | https://www.fool.com/coverage/better-buy/2026/12/09/hershey-vs-mcdonalds-which-s |
-| 2026-12-09 | Why Ormat Technologies Stock Is Plunging Today | ORA | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/09/why-ormat-technologies-stock-is-plungi |
-| 2026-12-09 | Starbucks Stock Just Hit a 20-Month High. Is Wall Street Get | SBUX | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/09/starbucks-stock-just-hit-a-20-month-hi |
 | 2026-12-09 | Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. H | LLY | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/09/eli-lilly-is-near-a-record-high-novo-n |
 | 2026-12-09 | Televisa: 3 Key Takeaways for Long-Term Investors | TV | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/09/televisa-3-key-takeaways-for- |
 | 2026-12-10 | Waystar: 3 Key Takeaways for Long-Term Investors | WAY | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/10/waystar-3-key-takeaways-for-l |
@@ -126,6 +122,10 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-12-14 | Strata: 3 Key Takeaways for Long-Term Investors | SRTA | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/14/strata-3-key-takeaways-for-lo |
 | 2026-12-14 | Roze AI Issues Letter to Shareholders Highlighting 2026 Achi | RZAI | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/14/3421164/0/en/roze-ai-issue |
 | 2026-12-14 | ESCO Earnings: 3 Things to Watch for Long-Term Investors | ESE | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/14/esco-earnings-3-things-to-wat |
+| 2026-12-16 | EyePoint, Inc. Investors Seeking Lead Plaintiff Role Have Un | EYPT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/16/3422301/0/en/eyepoint-inc- |
+| 2026-12-16 | INVESTOR ALERT: Pomerantz Law Firm Investigates Claims on Be | UNF | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/15/3422269/1087/en/investor-a |
+| 2026-12-16 | INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Lo | INOD | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/15/3422228/1087/en/investor-a |
+| 2026-12-16 | INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Lo | FMC | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/15/3422198/1087/en/investor-a |
 
 
 ---
