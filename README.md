@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-16 16:11 UTC
+**Last updated:** 2026-12-17 11:50 UTC
 
 ---
 
@@ -45,7 +45,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | Win rate | 0% |
 | Avg gain on completion | +0.00% |
 | Avg loss on break | -1.43% |
-| Days running | 157 |
+| Days running | 158 |
 
 ---
 
@@ -111,14 +111,6 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 
 | Flagged | Target | Ticker | Geo | Deal Price | Spread | Source | Notes/URL |
 |---------|--------|--------|-----|-----------|--------|--------|----------|
-| 2026-12-09 | Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. H | LLY | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/09/eli-lilly-is-near-a-record-high-novo-n |
-| 2026-12-09 | Televisa: 3 Key Takeaways for Long-Term Investors | TV | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/09/televisa-3-key-takeaways-for- |
-| 2026-12-10 | Waystar: 3 Key Takeaways for Long-Term Investors | WAY | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/10/waystar-3-key-takeaways-for-l |
-| 2026-12-10 | Space42 et Viasat officialisent la création d’Equatys | VSAT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/10/3419573/0/fr/space42-et-vi |
-| 2026-12-11 | Inventus Upsizes Non-Brokered Flow-Through Financing to $2.4 | MUX | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/11/3420242/0/en/inventus-upsi |
-| 2026-12-14 | LegalZoom Acquires Nav to Bring Business Credit and Funding  | LZ | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/14/3421230/0/en/legalzoom-acq |
-| 2026-12-14 | Ryman: 3 Key Takeaways for Long-Term Investors | RHP | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/14/ryman-3-key-takeaways-for-lon |
-| 2026-12-14 | Proofpoint Announces Pricing of $320 million of Additional 8 | VRNS | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/14/3421213/35374/en/proofpoin |
 | 2026-12-14 | Strata: 3 Key Takeaways for Long-Term Investors | SRTA | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/14/strata-3-key-takeaways-for-lo |
 | 2026-12-14 | Roze AI Issues Letter to Shareholders Highlighting 2026 Achi | RZAI | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/14/3421164/0/en/roze-ai-issue |
 | 2026-12-14 | ESCO Earnings: 3 Things to Watch for Long-Term Investors | ESE | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/14/esco-earnings-3-things-to-wat |
@@ -126,6 +118,14 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-12-16 | INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Lo | INOD | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/15/3422228/1087/en/investor-a |
 | 2026-12-16 | INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Lo | FMC | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/15/3422198/1087/en/investor-a |
 | 2026-12-16 | 3 Things Investors Should Know About Prenetics' Q3 Earnings | PRE | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/16/3-things-investors-should-kno |
+| 2026-12-17 | Global Net Lease, Inc. Announces Preferred Stock Dividends | GNL | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/17/3423318/0/en/global-net-le |
+| 2026-12-17 | Enlight Accelerates Its European Growth with Agreement to Ac | ENLT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/17/3423319/0/en/enlight-accel |
+| 2026-12-17 | FG Communities Holdings Provides Update on Its Common and Pr | FGC | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/17/3423298/0/en/fg-communitie |
+| 2026-12-17 | Not AeroVironment. Not Kratos. This Drone Stock Has an $835  | AVAV | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/17/aerovironment-kratos-drone-stock-ondas |
+| 2026-12-17 | 3 Things to Know About i3 Verticals' Q4 | IIIV | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/i3-verticals-3-key-takeaways- |
+| 2026-12-17 | 3 Things Investors Should Know About Nordson's Q4 | NDSN | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/nordson-3-key-takeaways-for-l |
+| 2026-12-17 | 3 Things Investors Should Know About HEICO's Q4 | HEI | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/heico-3-key-takeaways-for-lon |
+| 2026-12-17 | FLSmidth to acquire Transcale, expanding digital and lifecyc | FLIDY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/17/3423272/0/en/flsmidth-to-a |
 
 
 ---
