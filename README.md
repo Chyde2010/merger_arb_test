@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-17 11:50 UTC
+**Last updated:** 2026-12-18 11:30 UTC
 
 ---
 
@@ -45,7 +45,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | Win rate | 0% |
 | Avg gain on completion | +0.00% |
 | Avg loss on break | -1.43% |
-| Days running | 158 |
+| Days running | 159 |
 
 ---
 
@@ -118,14 +118,14 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-12-16 | INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Lo | INOD | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/15/3422228/1087/en/investor-a |
 | 2026-12-16 | INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Lo | FMC | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/15/3422198/1087/en/investor-a |
 | 2026-12-16 | 3 Things Investors Should Know About Prenetics' Q3 Earnings | PRE | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/16/3-things-investors-should-kno |
-| 2026-12-17 | Global Net Lease, Inc. Announces Preferred Stock Dividends | GNL | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/17/3423318/0/en/global-net-le |
 | 2026-12-17 | Enlight Accelerates Its European Growth with Agreement to Ac | ENLT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/17/3423319/0/en/enlight-accel |
 | 2026-12-17 | FG Communities Holdings Provides Update on Its Common and Pr | FGC | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/17/3423298/0/en/fg-communitie |
 | 2026-12-17 | Not AeroVironment. Not Kratos. This Drone Stock Has an $835  | AVAV | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/17/aerovironment-kratos-drone-stock-ondas |
 | 2026-12-17 | 3 Things to Know About i3 Verticals' Q4 | IIIV | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/i3-verticals-3-key-takeaways- |
 | 2026-12-17 | 3 Things Investors Should Know About Nordson's Q4 | NDSN | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/nordson-3-key-takeaways-for-l |
 | 2026-12-17 | 3 Things Investors Should Know About HEICO's Q4 | HEI | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/heico-3-key-takeaways-for-lon |
-| 2026-12-17 | FLSmidth to acquire Transcale, expanding digital and lifecyc | FLIDY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/17/3423272/0/en/flsmidth-to-a |
+| 2026-12-18 | 3 Things to Know About Reliance Global's Q3 | XGPU | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/18/reliance-global-3-key-takeawa |
+| 2026-12-18 | Nexans annonce une structure de financement révisée pour l’a | NEXNY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/18/3424178/0/fr/nexans-annonc |
 
 
 ---
