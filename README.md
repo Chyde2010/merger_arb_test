@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-24 12:41 UTC
+**Last updated:** 2026-12-25 12:28 UTC
 
 ---
 
@@ -45,7 +45,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | Win rate | 0% |
 | Avg gain on completion | +0.00% |
 | Avg loss on break | -1.43% |
-| Days running | 165 |
+| Days running | 166 |
 
 ---
 
@@ -111,10 +111,6 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 
 | Flagged | Target | Ticker | Geo | Deal Price | Spread | Source | Notes/URL |
 |---------|--------|--------|-----|-----------|--------|--------|----------|
-| 2026-12-16 | 3 Things Investors Should Know About Prenetics' Q3 Earnings | PRE | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/16/3-things-investors-should-kno |
-| 2026-12-17 | Enlight Accelerates Its European Growth with Agreement to Ac | ENLT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/17/3423319/0/en/enlight-accel |
-| 2026-12-17 | FG Communities Holdings Provides Update on Its Common and Pr | FGC | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/17/3423298/0/en/fg-communitie |
-| 2026-12-17 | Not AeroVironment. Not Kratos. This Drone Stock Has an $835  | AVAV | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/17/aerovironment-kratos-drone-stock-ondas |
 | 2026-12-17 | 3 Things to Know About i3 Verticals' Q4 | IIIV | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/i3-verticals-3-key-takeaways- |
 | 2026-12-17 | 3 Things Investors Should Know About Nordson's Q4 | NDSN | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/nordson-3-key-takeaways-for-l |
 | 2026-12-17 | 3 Things Investors Should Know About HEICO's Q4 | HEI | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/heico-3-key-takeaways-for-lon |
@@ -125,7 +121,11 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-12-23 | NextPlat Q3 Recap: 3 Things to Know | NXPL | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/23/nextplat-3-key-takeaways-for- |
 | 2026-12-23 | Chewy's Profits Are Growing Faster Than Its Sales. Is the St | CHWY | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/23/chewys-profits-are-growing-faster-than |
 | 2026-12-24 | Australian Oilseeds Holdings Limited Announces Plans to Adop | COOT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/24/3427252/0/en/australian-oi |
-| 2026-12-24 | SRX Global Inc. f/k/a SRx Health Solutions, Inc. (NYSE: SRXH | SRXH | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/24/3427244/9788/en/srx-global |
+| 2026-12-25 | SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announc | LULU | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/25/3427404/9788/en/shareholde |
+| 2026-12-25 | Caterpillar Inc. (NYSE: CAT) Investors: Class Action Lawsuit | CAT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/25/3427400/9788/en/caterpilla |
+| 2026-12-25 | Alignment Healthcare, Inc. (NASDAQ: ALHC) Investors: Class A | ALHC | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/25/3427399/9788/en/alignment- |
+| 2026-12-25 | LIND Merger Notice: Lindblad Expeditions Shareholders are No | LIND | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/25/3427389/0/en/lind-merger-n |
+| 2026-12-25 | FUN Investigation Notice: Six Flags Investors are Notified o | FUN | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/25/3427388/0/en/fun-investiga |
 
 
 ---
