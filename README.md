@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-28 14:41 UTC
+**Last updated:** 2026-12-29 13:48 UTC
 
 ---
 
@@ -45,7 +45,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | Win rate | 0% |
 | Avg gain on completion | +0.00% |
 | Avg loss on break | -1.43% |
-| Days running | 169 |
+| Days running | 170 |
 
 ---
 
@@ -111,7 +111,6 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 
 | Flagged | Target | Ticker | Geo | Deal Price | Spread | Source | Notes/URL |
 |---------|--------|--------|-----|-----------|--------|--------|----------|
-| 2026-12-17 | Not AeroVironment. Not Kratos. This Drone Stock Has an $835  | AVAV | US | TBC | TBC | polygon_news | https://www.fool.com/investing/2026/12/17/aerovironment-kratos-drone-stock-ondas |
 | 2026-12-17 | 3 Things to Know About i3 Verticals' Q4 | IIIV | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/i3-verticals-3-key-takeaways- |
 | 2026-12-17 | 3 Things Investors Should Know About Nordson's Q4 | NDSN | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/nordson-3-key-takeaways-for-l |
 | 2026-12-17 | 3 Things Investors Should Know About HEICO's Q4 | HEI | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/heico-3-key-takeaways-for-lon |
@@ -125,7 +124,8 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-12-25 | Caterpillar Inc. (NYSE: CAT) Investors: Class Action Lawsuit | CAT | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/25/3427400/9788/en/caterpilla |
 | 2026-12-25 | LIND Merger Notice: Lindblad Expeditions Shareholders are No | LIND | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/25/3427389/0/en/lind-merger-n |
 | 2026-12-25 | FUN Investigation Notice: Six Flags Investors are Notified o | FUN | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/25/3427388/0/en/fun-investiga |
-| 2026-12-28 | Psyence BioMed Signs Definitive Agreement Securing U.S. Ibog | PBM | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/28/3427657/0/en/psyence-biome |
+| 2026-12-29 | Abundia Global Impact Group Finalizes Feedstock Supply for C | AGIG | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/29/3427994/0/en/abundia-globa |
+| 2026-12-29 | Stryker Corporation (NYSE: SYK) Investors: Class Action Laws | SYK | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/29/3427963/9788/en/stryker-co |
 
 
 ---
