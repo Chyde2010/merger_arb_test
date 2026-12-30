@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-29 13:48 UTC
+**Last updated:** 2026-12-30 13:00 UTC
 
 ---
 
@@ -45,7 +45,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | Win rate | 0% |
 | Avg gain on completion | +0.00% |
 | Avg loss on break | -1.43% |
-| Days running | 170 |
+| Days running | 171 |
 
 ---
 
@@ -111,8 +111,6 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 
 | Flagged | Target | Ticker | Geo | Deal Price | Spread | Source | Notes/URL |
 |---------|--------|--------|-----|-----------|--------|--------|----------|
-| 2026-12-17 | 3 Things to Know About i3 Verticals' Q4 | IIIV | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/i3-verticals-3-key-takeaways- |
-| 2026-12-17 | 3 Things Investors Should Know About Nordson's Q4 | NDSN | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/nordson-3-key-takeaways-for-l |
 | 2026-12-17 | 3 Things Investors Should Know About HEICO's Q4 | HEI | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/heico-3-key-takeaways-for-lon |
 | 2026-12-18 | 3 Things to Know About Reliance Global's Q3 | XGPU | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/18/reliance-global-3-key-takeawa |
 | 2026-12-21 | Fury Announces Closing of C$6.6 Million Equity Financings | FURY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/21/3425006/0/en/fury-announce |
@@ -126,6 +124,8 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-12-25 | FUN Investigation Notice: Six Flags Investors are Notified o | FUN | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/25/3427388/0/en/fun-investiga |
 | 2026-12-29 | Abundia Global Impact Group Finalizes Feedstock Supply for C | AGIG | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/29/3427994/0/en/abundia-globa |
 | 2026-12-29 | Stryker Corporation (NYSE: SYK) Investors: Class Action Laws | SYK | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/29/3427963/9788/en/stryker-co |
+| 2026-12-30 | Destination XL Group Announces Stockholder Rejection of Prop | DXLG | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/30/3428456/0/en/destination-x |
+| 2026-12-30 | Schouw & Co. to initiate share buy-back programme of up to D | SEBYY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/30/3428409/0/en/schouw-co-to- |
 
 
 ---
