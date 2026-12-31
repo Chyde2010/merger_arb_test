@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-30 13:00 UTC
+**Last updated:** 2026-12-31 13:20 UTC
 
 ---
 
@@ -45,7 +45,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | Win rate | 0% |
 | Avg gain on completion | +0.00% |
 | Avg loss on break | -1.43% |
-| Days running | 171 |
+| Days running | 172 |
 
 ---
 
@@ -111,8 +111,6 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 
 | Flagged | Target | Ticker | Geo | Deal Price | Spread | Source | Notes/URL |
 |---------|--------|--------|-----|-----------|--------|--------|----------|
-| 2026-12-17 | 3 Things Investors Should Know About HEICO's Q4 | HEI | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/17/heico-3-key-takeaways-for-lon |
-| 2026-12-18 | 3 Things to Know About Reliance Global's Q3 | XGPU | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/18/reliance-global-3-key-takeawa |
 | 2026-12-21 | Fury Announces Closing of C$6.6 Million Equity Financings | FURY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/21/3425006/0/en/fury-announce |
 | 2026-12-21 | 3 Things to Know About Enhanced's Q3 | ENHA | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/21/enhanced-3-key-takeaways-for- |
 | 2026-12-23 | 3 Key Points From Figure's Q3 Earnings Call | FIGR | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/23/figure-3-key-takeaways-for-lo |
@@ -126,6 +124,8 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-12-29 | Stryker Corporation (NYSE: SYK) Investors: Class Action Laws | SYK | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/29/3427963/9788/en/stryker-co |
 | 2026-12-30 | Destination XL Group Announces Stockholder Rejection of Prop | DXLG | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/30/3428456/0/en/destination-x |
 | 2026-12-30 | Schouw & Co. to initiate share buy-back programme of up to D | SEBYY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/30/3428409/0/en/schouw-co-to- |
+| 2026-12-31 | Canadian Investment Regulatory Organization Trading Halt - H | ODYY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/31/3428828/0/en/canadian-inve |
+| 2026-12-31 | Concorde International Group Ltd. Reports First-Half 2026 Fi | CIGL | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/31/3428757/0/en/concorde-inte |
 
 
 ---
