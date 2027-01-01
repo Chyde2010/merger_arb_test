@@ -6,7 +6,7 @@
 > Manual position selection and qualitative review by operator.
 > Updated automatically every weekday at 08:20 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-31 13:20 UTC
+**Last updated:** 2027-01-01 13:51 UTC
 
 ---
 
@@ -45,7 +45,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | Win rate | 0% |
 | Avg gain on completion | +0.00% |
 | Avg loss on break | -1.43% |
-| Days running | 172 |
+| Days running | 173 |
 
 ---
 
@@ -111,7 +111,6 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 
 | Flagged | Target | Ticker | Geo | Deal Price | Spread | Source | Notes/URL |
 |---------|--------|--------|-----|-----------|--------|--------|----------|
-| 2026-12-21 | Fury Announces Closing of C$6.6 Million Equity Financings | FURY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/21/3425006/0/en/fury-announce |
 | 2026-12-21 | 3 Things to Know About Enhanced's Q3 | ENHA | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/21/enhanced-3-key-takeaways-for- |
 | 2026-12-23 | 3 Key Points From Figure's Q3 Earnings Call | FIGR | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/23/figure-3-key-takeaways-for-lo |
 | 2026-12-23 | NextPlat Q3 Recap: 3 Things to Know | NXPL | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/23/nextplat-3-key-takeaways-for- |
@@ -126,6 +125,7 @@ Example at 90% completion, 3% spread: 0.5% — **TRADE**
 | 2026-12-30 | Schouw & Co. to initiate share buy-back programme of up to D | SEBYY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/30/3428409/0/en/schouw-co-to- |
 | 2026-12-31 | Canadian Investment Regulatory Organization Trading Halt - H | ODYY | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/31/3428828/0/en/canadian-inve |
 | 2026-12-31 | Concorde International Group Ltd. Reports First-Half 2026 Fi | CIGL | US | TBC | TBC | polygon_news | https://www.globenewswire.com/news-release/2026/12/31/3428757/0/en/concorde-inte |
+| 2027-01-01 | 3 Key Takeaways Investors Should Know About Motorola Solutio | MSI | US | TBC | TBC | polygon_news | https://www.fool.com/earnings/takeaways/2026/12/31/3-key-takeaways-investors-sho |
 
 
 ---
